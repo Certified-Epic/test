@@ -1,0 +1,94 @@
+{
+  "planets": [
+    {
+      "id": "core-1",
+      "name": "Core I",
+      "tier": 1,
+      "topics": [
+        {
+          "id": "fitness",
+          "title": "Fitness",
+          "nodes": [
+            {
+              "id": "run-5k",
+              "title": "Run 5km",
+              "desc": "Complete a 5km run",
+              "status": "completed",
+              "tier": 1,
+              "angle": 20,
+              "rad": 70
+            },
+            {
+              "id": "pushups-100",
+              "title": "100 Pushups",
+              "desc": "Do 100 pushups in single session",
+              "status": "available",
+              "tier": 1,
+              "angle": -40,
+              "rad": 75
+            }
+          ]
+        },
+        {
+          "id": "study",
+          "title": "Study",
+          "nodes": [
+            {
+              "id": "anki-30",
+              "title": "30 Anki Cards",
+              "desc": "Review 30 Anki cards",
+              "status": "completed",
+              "tier": 1,
+              "angle": 140,
+              "rad": 68
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-2",
+      "name": "Core II",
+      "tier": 2,
+      "locked": true,
+      "topics": [
+        {
+          "id": "coding",
+          "title": "Coding",
+          "nodes": [
+            {
+              "id": "git-commit",
+              "title": "Make 10 Commits",
+              "desc": "Make 10 meaningful git commits",
+              "status": "locked",
+              "tier": 2,
+              "angle": -10,
+              "rad": 72
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-3",
+      "name": "Core III",
+      "tier": 3,
+      "locked": true,
+      "topics": []
+    },
+    {
+      "id": "core-4",
+      "name": "Core IV",
+      "tier": 4,
+      "locked": true,
+      "topics": []
+    },
+    {
+      "id": "core-5",
+      "name": "Core V",
+      "tier": 5,
+      "locked": true,
+      "topics": []
+    }
+  ]
+}

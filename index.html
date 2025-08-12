@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Simplified Star Chart v2</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <audio id="bg-audio" src="" loop></audio>
+  <audio id="sfx-hover" src=""></audio>
+  <div id="app">
+    <div id="starfield"></div>
+    <div id="stage">
+      <img id="center-image" src="assets/center.png" alt="center"/>
+      <div id="orbit-container"></div>
+    </div>
+
+    <div id="hud">
+      <button id="open-admin">Admin</button>
+      <button id="download-json">Download JSON</button>
+    </div>
+  </div>
+
+  <!-- Zoom overlay showing planet surface and nodes -->
+  <div id="planet-zoom" class="hidden" aria-hidden="true">
+    <div id="zoom-stage">
+      <button id="close-zoom" aria-label="Close">✕</button>
+      <div id="zoom-planet">
+        <img id="zoom-planet-img" src="assets/planet.png" alt="planet"/>
+        <svg id="zoom-branches" width="800" height="800" viewBox="0 0 800 800" preserveAspectRatio="xMidYMid meet"></svg>
+        <div id="planet-nodes"></div>
+      </div>
+      <div id="zoom-info">
+        <h2 id="zoom-title"></h2>
+        <div id="zoom-topics"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Admin modal -->
+  <div id="admin-modal" class="hidden">
+    <div id="admin-panel">
+      <h3>Admin Panel (client-side)</h3>
+      <label>Password: <input id="admin-pass" type="password" value=""></label>
+      <div class="admin-actions">
+        <button id="load-json">Load</button>
+        <button id="save-json">Save</button>
+        <button id="bulk-unlock">Bulk Unlock Tier 1</button>
+        <button id="reset-json">Reset Sample</button>
+        <button id="download-json-admin">Download JSON</button>
+      </div>
+      <textarea id="admin-editor"></textarea>
+      <button id="close-admin">Close</button>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+{
+  "orbitRadius": 240,
+  "planetSize": 96,
+  "animationSpeed": 1.0,
+  "glowIntensity": 0.85,
+  "centerImage": "assets/center.png",
+  "planetImage": "assets/planet.png",
+  "audio": {
+    "bg": "https://files.catbox.moe/ej4uff.mp3",
+    "hover": "https://files.catbox.moe/kftxci.mp3"
+  },
+  "icons": {
+    "lock": "https://files.catbox.moe/jbhsjx.png",
+    "available_overlay": "https://files.catbox.moe/2tciqz.png",
+    "projector": "https://files.catbox.moe/i76wxr.png",
+    "junction": "https://files.catbox.moe/z7t4yb.png"
+  }
+}
